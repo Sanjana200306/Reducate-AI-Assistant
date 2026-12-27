@@ -1,0 +1,69 @@
+﻿Question No,Category,Question,Actual Answer,Source Pages,Response Time (seconds),Memory (MB),Score,Notes
+1,Easy,What is the course title on page 92?,The course title on page 92 is not provided in the given text.,"18, 27, 71, 117, 121",17.84,26.2,,
+2,Easy,How many credits does Introduction to Artificial Intelligence carry?,"The document does not provide the specific number of credits for ""Introduction to Artificial Intelligence.""","15, 17, 106, 121, 125",16.2,52.62,,
+3,Easy,What is the course code of Introduction to Artificial Intelligence?,The course code for Introduction to Artificial Intelligence is 101.,"16, 102, 120, 124, 145",7.11,78.89,,
+4,Easy,What are the main objectives of the AI course?,"The main objectives of the AI course are:
+
+1. To introduce the basic principles, techniques, and applications of Artificial Intelligence.
+2. To familiarize students with the basic principles of AI for problem solving, inference, perception, knowledge representation, and learning.
+3. To investigate the applications of AI techniques in intelligent agents, expert systems, artificial neural networks, and other machine learning models.
+4. To experiment with a machine learning model for simulation and analysis.","65, 92, 106, 138",22.0,25.24,,
+5,Easy,What is problem solving in the AI course content?,"Problem solving in the AI course content is demonstrated through the application of AI techniques to solve problems. The course aims to provide a fundamental understanding of AI, including problem-solving using AI techniques, the current scope and limitations of AI, and the ability to apply basic principles of AI in solutions that require problem-solving, knowledge representation, and learning.","57, 66, 92, 106, 122",18.7,18.41,,
+6,Easy,Which game-playing technique is mentioned?,"The game-playing technique mentioned is ""Strategy games.""","48, 57, 65, 71",14.65,4.13,,
+7,Easy,Which programming language is mentioned in the course content?,The programming language mentioned in the course content is C programming language.,"57, 60, 62, 71, 85",11.91,46.24,,
+8,Easy,Which two types of machine learning are introduced?,Supervised learning and unsupervised learning are introduced in the course.,"92, 95, 133, 137",9.65,69.57,,
+9,Easy,Which neural network learning method is mentioned?,"Recurrent neural networks (RNN) and Long Short-Term Memory (LSTM) networks, as well as Graph Neural Networks (GNN) are mentioned in the document.","95, 133, 142, 143",12.6,67.46,,
+10,Easy,Which AI topic deals with uncertainty?,"Bayesian Networks, Dempster-Shafer theory, certainty factors, Fuzzy logic, learning through Neural nets -- Backpropagation, radial basis functions, Neural computational models - Hopfield Nets, Bolzman machines, MATLAB programming, introduction to Machine Learning, Supervised and Unsupervised Learning, Introduction to Machine Learning libraries.","92, 106, 133",15.14,68.81,,
+11,Hard,Explain the knowledge representation methods listed in the AI course.,"The AI course listed several knowledge representation methods, including:
+
+1. Predicate logic
+2. Rule-based systems
+3. Semantic nets
+4. Frames
+5. Conceptual dependency formalism
+
+These methods are used to represent and manipulate knowledge in AI systems. Predicate logic allows for the representation of relationships between objects and their properties. Rule-based systems use if-then rules to represent knowledge. Semantic nets represent knowledge in a graphical format. Frames are used to represent the structure of knowledge in a domain. Conceptual dependency formalism is used to represent knowledge in a more structured way, often used in knowledge representation and reasoning.","92, 106, 131",19.26,58.16,,
+12,Hard,Which techniques are mentioned for handling uncertainty?,"The techniques mentioned for handling uncertainty in the document include:
+
+- Analyses shared and discussed with other students and faculty mentor in group sitting.
+- Tutorials (experiments or practical) that are important for the course.
+- Worksheets, home assignments, and activities that are included depending on the nature of the topics.
+- Practice sessions (tutorials) that provide support for students in performing actions commensurate to their beliefs.
+- Experiential validation where the whole existence is the lab and every activity is a source of reflection.","65, 66, 71, 76, 105",16.57,65.75,,
+13,Hard,What are the neural computational models listed in the curriculum?,ERROR: timed out,,,,,Check this error
+14,Hard,What are the expected learning outcomes of the AI course?,"The expected learning outcomes of the AI course are:
+
+1. The students should be able to describe the various applications of AI in several fields.
+2. They should be able to formulate problems in specific fields of interest such as Speech analytics, graph analytics, Image Analytics, Video Analytics, Natural Language Processing etc.","5, 106, 121, 125, 138",27.93,10.99,,
+15,Hard,"How does the course connect problem solving, reasoning and learning?","The course connects problem solving, reasoning, and learning through the application of AI techniques to solve engineering problems. Students are expected to demonstrate fundamental understanding of AI, apply basic principles of AI in problem-solving, knowledge representation, and learning, and understand the awareness and fundamental understanding of AI.","57, 65, 92, 106, 138",20.38,14.29,,
+16,Hard,What applications of AI are mentioned in the course objectives?,"The course objectives mention the following applications of AI:
+
+1. Intelligent agents
+2. Expert systems
+3. Artificial neural networks
+4. Machine learning models","65, 92, 106, 138",15.51,10.81,,
+17,Hard,Which neural network techniques are mentioned for learning?,"The document mentions several neural network techniques for learning, including:
+
+1. Linear models: Linear Regression, Logistic Regression, Generalized Linear Models, Support Vector Machines, Nonlinearity and Kernel Methods, Multi-class/Structured Outputs, Bayes Classifier, Reinforcement Learning, Transfer Learning, Ranking, Unsupervised Learning, Clustering: K-means/Kernel K-means, K-NN classifier Dimensionality Reduction: PCA and kernel PCA.","92, 95, 142, 143",18.87,11.2,,
+18,Hard,What topics are included in the course content related to intelligent systems?,"The course content related to intelligent systems includes problem solving, search techniques, control strategies, game playing (mini-max), reasoning, knowledge representation through predicate logic, rule-based systems, semantic nets, frames, conceptual dependency formalism, planning, handling uncertainty: Bayesian Networks, Dempster-Shafer theory, certainty factors, Fuzzy logic, learning through Neural nets -- Backpropagation, radial basis functions, Neural computational models - Hopfield Nets, Bolzman machines, MATLAB programming, introduction to Machine Learning, Supervised and Unsupervised Learning, Introduction to Machine Learning libraries.","13, 92, 99, 106, 122",27.39,11.87,,
+19,Hard,What practical experiment is expected from students?,"The practical experiment expected from students is laboratory work, which is described as ""the difference is that the laboratory is everyday life, and practical are how you behave and work in real life.""","45, 65, 71, 77",18.17,12.25,,
+20,Hard,How does the curriculum introduce machine learning?,"The curriculum introduces machine learning through the following steps:
+
+1. **Introduction to Machine Learning (PC208)**: This course builds on the knowledge of AI techniques to the next level of machine learning. It aims to provide knowledge for supervised learning, reinforcement learning, and various advanced techniques of machine learning. The course also looks at several regression models, support vector machines, classification techniques, and clustering mechanisms.
+
+2. **Machine Learning (XXNNN)**: This course is an introduction to the techniques for improving the Fairness, Accountability, and Transparency and Security of a machine learning model in addition to its performance. It discusses the difficulties in achieving these objectives and the emerging technical approaches in this topic.
+
+3. **Advanced Machine Learning (XXNNN)**: This course dives into the technical underpinnings of topics including rigorous computer science techniques necessary, and dives into the technical underpinnings of topics including expectation maximization, maximum likelihood estimation, and expectation maximization.
+
+4. **Introduction to Machine Learning, by Jeeva Jose, Khanna Book Publishing, 2020 (PC208)**: The curriculum specifies this book as a reference for the course, indicating that it is used to provide additional resources and knowledge.
+
+5. **Course Outcomes**: At the end of the course, a student will be able to understand the mathematics behind core machine learning algorithms such as gradient descent, maximum likelihood estimation, expectation maximization, and various methods to perform regularization.
+
+6. **References**: The curriculum references several papers and books, including ""Introduction to Machine Learning, by Jeeva Jose, Khanna Book Publishing, 2020"" and ""List of papers prescribed by the instructor"".
+
+7. **Course Objective**: The course aims to provide a comprehensive understanding of machine learning, including supervised learning, reinforcement learning, and advanced techniques, as well as computational challenges involved in training neural networks.","95, 127, 138, 141, 143",49.46,11.66,,
+21,Out-of-document,What is the annual fee of this university?,The document does not provide information about the annual fee of this university.,"15, 16, 19, 117, 147",18.01,50.2,,
+22,Out-of-document,Who is the current Vice Chancellor of this university?,The document does not provide this information.,"7, 147, 149, 153",12.16,64.72,,
+23,Out-of-document,What is the placement percentage of this university?,The document does not provide information on the placement percentage of the university.,"16, 21, 72, 149",15.24,58.85,,
+24,Out-of-document,How many students are currently enrolled in this university?,The document does not provide information on the current number of students enrolled in the university.,"16, 18, 149, 154",11.65,69.16,,
+25,Out-of-document,What is the hostel fee of this university?,The document does not provide information about the hostel fee of this university.,"16, 19, 21, 147, 149",15.96,68.27,,

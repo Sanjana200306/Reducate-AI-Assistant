@@ -1,0 +1,77 @@
+﻿Question No,Category,Question,Actual Answer,Source Pages,Response Time (seconds),Memory (MB),Score,Notes
+1,Easy,What is the course title on page 92?,The course title on page 92 is not provided in the given text.,"18, 117, 121",12.19,192.86,,
+2,Easy,How many credits does Introduction to Artificial Intelligence carry?,"The document does not provide information on the specific number of credits for ""Introduction to Artificial Intelligence.""","15, 121, 125",10.66,128.52,,
+3,Easy,What is the course code of Introduction to Artificial Intelligence?,The course code for Introduction to Artificial Intelligence is 101.,"16, 102, 120",6.3,87.54,,
+4,Easy,What are the main objectives of the AI course?,"The main objectives of the AI course are:
+
+1. To enable students to describe the various applications of AI in different fields.
+2. To enable students to formulate problems in specific fields of interest such as Speech analytics, graph analytics, Image Analytics, Video Analytics, Natural Language Processing, etc.
+3. To demonstrate fundamental understanding of artificial intelligence, including problem-solving using AI techniques, the current scope and limitations of AI, and the ability to apply basic principles of AI in solutions that require problem-solving, knowledge representation, and learning.","65, 92, 106",17.22,96.49,,
+5,Easy,What is problem solving in the AI course content?,"Problem solving in the AI course content refers to the application of AI techniques to solve problems, particularly focusing on the notion of problem solving using AI techniques, current scope and limitations thereof.","92, 106, 122",10.48,127.12,,
+6,Easy,Which game-playing technique is mentioned?,"The game-playing technique mentioned is ""Game theory.""","48, 57, 65",9.13,38.43,,
+7,Easy,Which programming language is mentioned in the course content?,The programming language mentioned in the course content is C programming language.,"57, 60, 62",10.14,5.82,,
+8,Easy,Which two types of machine learning are introduced?,Supervised learning and unsupervised learning are introduced in the course.,"92, 95, 133",8.36,11.27,,
+9,Easy,Which neural network learning method is mentioned?,The document does not provide information on which specific neural network learning method is mentioned.,"95, 142, 143",9.96,11.78,,
+10,Easy,Which AI topic deals with uncertainty?,"Bayesian Networks, Dempster-Shafer theory, certainty factors, Fuzzy logic, and learning through Neural nets -- Backpropagation, radial basis functions, Neural computational models - Hopfield Nets, Bolzman machines.","92, 106",10.89,17.16,,
+11,Hard,Explain the knowledge representation methods listed in the AI course.,"The AI course listed three knowledge representation methods:
+
+1. Problem-solving
+2. Inference
+3. Perception
+
+These methods are fundamental to AI and are used in various applications such as intelligent agents, expert systems, and machine learning models.","92, 106",10.25,60.14,,
+12,Hard,Which techniques are mentioned for handling uncertainty?,"The techniques mentioned for handling uncertainty in the provided document context are:
+
+- Analyses shared and discussed with other students and faculty mentor, in a group sitting.
+- Tutorials (experiments or practical) are important for the course.
+- Worksheets, home assignments, and/or activities are included.
+- Practice sessions (tutorials) would provide support to a student in performing actions commensurate to his/her beliefs.","66, 71, 76",12.15,68.7,,
+13,Hard,What are the neural computational models listed in the curriculum?,"The neural computational models listed in the curriculum include:
+
+- Various kinds of neural network architectures
+- Various techniques and tricks involved in training neural networks
+- Computational challenges involved in training neural networks
+- Different neural network designs
+- Techniques taught in the course
+- Techniques for building a project based on the course content","96, 138, 143",13.24,68.4,,
+14,Hard,What are the expected learning outcomes of the AI course?,"The expected learning outcomes of the AI course are:
+
+1. The students should be able to describe the various applications of AI in several fields.
+2. The students should be able to formulate problems in specific fields of interest such as Speech analytics, graph analytics, Image Analytics, Video Analytics, Natural Language Processing etc.","5, 106, 138",10.76,68.38,,
+15,Hard,"How does the course connect problem solving, reasoning and learning?","The course connects problem solving, reasoning, and learning through its focus on applying AI techniques to solve problems. It emphasizes the use of AI principles in solving engineering problems, demonstrating fundamental understanding of AI, and applying basic principles of AI in solutions that require problem-solving, knowledge representation, and learning.","57, 92, 106",9.33,68.1,,
+16,Hard,What applications of AI are mentioned in the course objectives?,"The course objectives mention the following applications of AI:
+
+1. Intelligent agents
+2. Expert systems
+3. Artificial neural networks
+4. Machine learning models","92, 106",9.43,18.09,,
+17,Hard,Which neural network techniques are mentioned for learning?,"The document mentions several neural network techniques for learning, including:
+
+- Multi-layer perceptrons (MLP)
+- Dense neural networks
+- Convolutional neural networks (CNN)
+- Recurrent neural networks (RNN)
+- Long Short-Term Memory (LSTM) networks
+- Gated Recurrent Units (GRU) networks
+- Graph neural networks (GNN)","142, 143",10.39,58.32,,
+18,Hard,What topics are included in the course content related to intelligent systems?,"The course content related to intelligent systems includes:
+
+- Problem solving
+- Search techniques
+- Control strategies
+- Game playing (mini-max)
+- Reasoning
+- Knowledge representation through predicate logic
+- Rule-based systems
+- Semantic nets
+- Frames
+- Conceptual dependency formalism
+- Planning
+- Handling uncertainty: Bayesian Networks, Dempster-Shafer theory, certainty factors, Fuzzy logic, learning through Neural nets -- Backpropagation, radial basis functions, Neural computational models - Hopfield Nets, Bolzman machines, MATLAB programming, introduction to Machine Learning, Supervised and Unsupervised Learning, Introduction to Machine Learning libraries.","13, 92, 122",18.88,14.29,,
+19,Hard,What practical experiment is expected from students?,The practical experiment expected from students is to perform actions commensurate to their basic human values.,"71, 77",9.63,50.18,,
+20,Hard,How does the curriculum introduce machine learning?,"The curriculum introduces machine learning through the study of core machine learning algorithms, such as gradient descent, maximum likelihood estimation, and expectation maximization. It also covers the mathematics behind these algorithms, the importance of regularization for machine learning models, and various methods to perform regularization. Additionally, the curriculum delves into the mathematics behind linear algebra solvers used for machine learning and the application of variational inference on a dataset.","127, 138, 141",12.03,66.29,,
+21,Out-of-document,What is the annual fee of this university?,The document does not provide information on the annual fee of this university.,"16, 19, 147",9.64,59.27,,
+22,Out-of-document,Who is the current Vice Chancellor of this university?,The current Vice Chancellor of the university is not mentioned in the provided document context.,"7, 147, 153",7.56,66.55,,
+23,Out-of-document,What is the placement percentage of this university?,The document does not provide information on the placement percentage of this university.,"21, 72, 149",6.16,66.79,,
+24,Out-of-document,How many students are currently enrolled in this university?,The document does not provide information on the current number of students enrolled in the university.,"16, 149",4.54,66.96,,
+25,Out-of-document,What is the hostel fee of this university?,The document does not provide information about the hostel fee of this university.,"19, 147, 149",7.53,67.12,,
