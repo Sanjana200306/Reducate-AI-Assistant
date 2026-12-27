@@ -35,4 +35,4 @@ With the project's Python dependencies installed and Ollama running:
 .\\venv\\Scripts\\Activate.ps1
 
 python .\\ask\_assistant.py
-
+[Demo video – Google Drive](https://drive.google.com/drive/folders/1JW4tnrgyTp_U2AlHLFcQGmQpvr4RlEVG?usp=sharing)
